@@ -1,15 +1,15 @@
 {
-  "notes": "Portal MFE logiciel v0.1.185 (bundled UI).",
-  "version": "0.1.185",
-  "pub_date": "2026-12-04T11:10:18.423Z",
+  "pub_date": "2026-12-04T11:38:57.210Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.185/Portal-MFE_0.1.185_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTcwVm5WTDUrSmlEUzByT0xuekdGenBOeWRBNHROYTczM2pDeTRWdFprUmdqWTd2TmIxc3oyZ2FZWkF1MEVZbHZqUDUzZW0renJCL05BZjFvaU9ld3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgyNjEzCWZpbGU6UG9ydGFsLU1GRV8wLjEuMTg1X3g2NC1zZXR1cC5leGUKZXZkamNPWldkeTE5OWk3UUZpcEpJaTVRbGhMbmh1aE5jZi8zQ3ROWm5ZTS94c1EwOWlOdzFzeGMvSGlRTXBkbDdiSFdQVlJsOTNHa2QrVExsbWdHRFE9PQo="
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.186/Portal-MFE_0.1.186_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTdwSWRiQ0lCNEVOTXgrU0kzRXNsWkRxdHBYSy9PSUs1SWJKZ1FZNTF1SGpySjZxUUhiV0MxUUxQTFhrMjhxSGFmTjJhMTA4b2tkamVWdkYxcWlybUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg0MzMyCWZpbGU6UG9ydGFsLU1GRV8wLjEuMTg2X3g2NC1zZXR1cC5leGUKT2Z4bFRnSmZjSXgyMG1HdTZGeUlHVjIrWU10dmN3U21zMXBoS0ttb1NSZGwyS05kamo3b1ZhWFF0dzdGa201ekIyZ0hmWWhzbTR5WXBLd3FweVg5Q3c9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.185/Portal-MFE_0.1.185_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTcwVm5WTDUrSmlEUzByT0xuekdGenBOeWRBNHROYTczM2pDeTRWdFprUmdqWTd2TmIxc3oyZ2FZWkF1MEVZbHZqUDUzZW0renJCL05BZjFvaU9ld3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgyNjEzCWZpbGU6UG9ydGFsLU1GRV8wLjEuMTg1X3g2NC1zZXR1cC5leGUKZXZkamNPWldkeTE5OWk3UUZpcEpJaTVRbGhMbmh1aE5jZi8zQ3ROWm5ZTS94c1EwOWlOdzFzeGMvSGlRTXBkbDdiSFdQVlJsOTNHa2QrVExsbWdHRFE9PQo="
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.186/Portal-MFE_0.1.186_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTdwSWRiQ0lCNEVOTXgrU0kzRXNsWkRxdHBYSy9PSUs1SWJKZ1FZNTF1SGpySjZxUUhiV0MxUUxQTFhrMjhxSGFmTjJhMTA4b2tkamVWdkYxcWlybUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg0MzMyCWZpbGU6UG9ydGFsLU1GRV8wLjEuMTg2X3g2NC1zZXR1cC5leGUKT2Z4bFRnSmZjSXgyMG1HdTZGeUlHVjIrWU10dmN3U21zMXBoS0ttb1NSZGwyS05kamo3b1ZhWFF0dzdGa201ekIyZ0hmWWhzbTR5WXBLd3FweVg5Q3c9PQo="
     }
-  }
+  },
+  "version": "0.1.186",
+  "notes": "Portal MFE logiciel v0.1.186 (bundled UI)."
 }
