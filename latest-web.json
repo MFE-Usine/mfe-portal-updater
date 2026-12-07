@@ -1,15 +1,15 @@
 {
-  "notes": "Portal MFE logiciel v0.1.191 (bundled UI).",
-  "pub_date": "2026-12-07T09:26:06.442Z",
+  "notes": "Portal MFE logiciel v0.1.192 (bundled UI).",
   "platforms": {
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTI2OXplYzhWTlUvTzgzUk9OWXZSV0tFaDZnNytqd2Z5ZlV1SVJVbXNmTDZSUVhMQ0p1OTVnV3F6U2NDSG13dllGVm1sUUNhYWYyTGgrSWpBVFByVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1NTYxCWZpbGU6UG9ydGFsLU1GRV8wLjEuMTkxX3g2NC1zZXR1cC5leGUKRThkRHBISkFYMUU1cUpYbVdhbGtJamZrUzhCOXpKT2hXc2Z2T25MZkFjRjUxUStQcyt0RGIzb0o5THMzMXRZVHhuT2V1YlUvb1lzWStSQnQ5T0JFQkE9PQo=",
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.191/Portal-MFE_0.1.191_x64-setup.exe"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTI2OXplYzhWTlUvTzgzUk9OWXZSV0tFaDZnNytqd2Z5ZlV1SVJVbXNmTDZSUVhMQ0p1OTVnV3F6U2NDSG13dllGVm1sUUNhYWYyTGgrSWpBVFByVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1NTYxCWZpbGU6UG9ydGFsLU1GRV8wLjEuMTkxX3g2NC1zZXR1cC5leGUKRThkRHBISkFYMUU1cUpYbVdhbGtJamZrUzhCOXpKT2hXc2Z2T25MZkFjRjUxUStQcyt0RGIzb0o5THMzMXRZVHhuT2V1YlUvb1lzWStSQnQ5T0JFQkE9PQo=",
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.191/Portal-MFE_0.1.191_x64-setup.exe"
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.192/Portal-MFE_0.1.192_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTQ0SjRsanpMK3VBY01uTlg2cU5SZmU3RE5zT09aTTFITnl3bE1rTFROdnBSRW9Sc1J0SEdHMDllcENMNnJOT3Myd2xFQkNSSE1sN1VRNXlzeFJyTkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ1NDg0CWZpbGU6UG9ydGFsLU1GRV8wLjEuMTkyX3g2NC1zZXR1cC5leGUKcXlMQkVDVTZPMTJzZFkzL25GVjUvdi9OZFNZZ3ZNODFCMkRCd29CWFlKVXlHN3c2YnE1WWs0K3N2VmVqS3paNFUxV0ZjVWd6RHdnNU9DcmsvbEhFQlE9PQo="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.192/Portal-MFE_0.1.192_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTQ0SjRsanpMK3VBY01uTlg2cU5SZmU3RE5zT09aTTFITnl3bE1rTFROdnBSRW9Sc1J0SEdHMDllcENMNnJOT3Myd2xFQkNSSE1sN1VRNXlzeFJyTkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ1NDg0CWZpbGU6UG9ydGFsLU1GRV8wLjEuMTkyX3g2NC1zZXR1cC5leGUKcXlMQkVDVTZPMTJzZFkzL25GVjUvdi9OZFNZZ3ZNODFCMkRCd29CWFlKVXlHN3c2YnE1WWs0K3N2VmVqS3paNFUxV0ZjVWd6RHdnNU9DcmsvbEhFQlE9PQo="
     }
   },
-  "version": "0.1.191"
+  "pub_date": "2026-12-07T12:11:29.020Z",
+  "version": "0.1.192"
 }
