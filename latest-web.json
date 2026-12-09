@@ -1,15 +1,15 @@
 {
-  "version": "0.1.199",
+  "version": "0.1.200",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeXo5ajRneVRKVEZURDhEQzdyYlNBZm5EUzlGVFV2dFRCd0N0RWQ3VmliNHhPeTU2S0ZYejhaZFJzbTJHNWt6ZEYyWkRmMUFhdjRnN3hXb3U1U0E4MXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MzQ1CWZpbGU6UG9ydGFsLU1GRV8wLjEuMTk5X3g2NC1zZXR1cC5leGUKSDB0TE9hYnF5WjN5M2FLL3RqeGJycnZHcDJHMTdJMWl2WWFidVBhZ3grRzNHbjRhbTBQTEhBb2lCU1VwVzdUS09KaXc5OHRnNkdyRkhOUjVqSDR3QVE9PQo=",
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.199/Portal-MFE_0.1.199_x64-setup.exe"
-    },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeXo5ajRneVRKVEZURDhEQzdyYlNBZm5EUzlGVFV2dFRCd0N0RWQ3VmliNHhPeTU2S0ZYejhaZFJzbTJHNWt6ZEYyWkRmMUFhdjRnN3hXb3U1U0E4MXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MzQ1CWZpbGU6UG9ydGFsLU1GRV8wLjEuMTk5X3g2NC1zZXR1cC5leGUKSDB0TE9hYnF5WjN5M2FLL3RqeGJycnZHcDJHMTdJMWl2WWFidVBhZ3grRzNHbjRhbTBQTEhBb2lCU1VwVzdUS09KaXc5OHRnNkdyRkhOUjVqSDR3QVE9PQo=",
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.199/Portal-MFE_0.1.199_x64-setup.exe"
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.200/Portal-MFE_0.1.200_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeXpRd2xTQ0FseldwcWNIdVNhVUtDYno0MGlnUUZiWm5GQW1lSmJvSU5OTWhlVTFjRWJVVjFrY0U3TUozNjJ1U0thcGk0VUxWcjFNYlVWNG1lZW9PZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5NTk5CWZpbGU6UG9ydGFsLU1GRV8wLjEuMjAwX3g2NC1zZXR1cC5leGUKSDA3bS9lNUdGTUx5NE9odFdRc3ZPb0czKzhaZ2tPUWdqTTlRdGpMM0hNYUtQcUJ5TFh5ZnRZamdNc2JZb1dnTWNGMEc0eFZYMVBTUVpEY3Z1NUgyREE9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.200/Portal-MFE_0.1.200_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeXpRd2xTQ0FseldwcWNIdVNhVUtDYno0MGlnUUZiWm5GQW1lSmJvSU5OTWhlVTFjRWJVVjFrY0U3TUozNjJ1U0thcGk0VUxWcjFNYlVWNG1lZW9PZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5NTk5CWZpbGU6UG9ydGFsLU1GRV8wLjEuMjAwX3g2NC1zZXR1cC5leGUKSDA3bS9lNUdGTUx5NE9odFdRc3ZPb0czKzhaZ2tPUWdqTTlRdGpMM0hNYUtQcUJ5TFh5ZnRZamdNc2JZb1dnTWNGMEc0eFZYMVBTUVpEY3Z1NUgyREE9PQo="
     }
   },
-  "notes": "Portal MFE logiciel v0.1.199 (bundled UI).",
-  "pub_date": "2026-12-09T11:39:11.857Z"
+  "notes": "Portal MFE logiciel v0.1.200 (bundled UI).",
+  "pub_date": "2026-12-09T12:33:24.748Z"
 }
