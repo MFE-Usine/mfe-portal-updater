@@ -1,15 +1,15 @@
 {
-  "pub_date": "2026-12-10T11:29:42.961Z",
-  "notes": "Portal MFE logiciel v0.1.203 (bundled UI).",
-  "version": "0.1.203",
+  "version": "0.1.204",
+  "pub_date": "2026-12-10T12:15:15.624Z",
+  "notes": "Portal MFE logiciel v0.1.204 (bundled UI).",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTZxTmdENHFmZ1pNdWFkbUIvUGxaSkt1d3d2M2V2cHhqSk1XRGJLY1hhRE54NmxsNXdYQld2dnh1TDFGNkZheWwvNEJKT1lhQUVWZ1MvbHQ4T3QxUHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyMTc3CWZpbGU6UG9ydGFsLU1GRV8wLjEuMjAzX3g2NC1zZXR1cC5leGUKdDI4OHhTTmFHVDVMb2ZXN0JWQjNweVZvWHpmb1V0ZTNNdUFiRXNWYldGSnFib2dHMFdVUzJBK0pPMlVXMXZxZklEa0tGTXhDSHRzT2dESHliWmlkQWc9PQo=",
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.203/Portal-MFE_0.1.203_x64-setup.exe"
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.204/Portal-MFE_0.1.204_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeXlyU3ZZNnA4cWlkNndYeks1MHJpeTFzd0luQTZGQm1PTG9GVEIwSy9QamN0MVhFK2wrNWZCcHBlR25YNzlqb0hvQ3dxR24vNTJvbkQ1VzJWd3hkNmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0OTA5CWZpbGU6UG9ydGFsLU1GRV8wLjEuMjA0X3g2NC1zZXR1cC5leGUKRzJZbnhJVE54YWZDdlF5Vmx1RjhueHZCck5ybzdxRmN4R1FsSmZKNlkxNzk0YUJ2U09Va05QRGtGZWk2TUN0T2Q0M1JRRXFpYzJ5WVdhNGdWL28zRHc9PQo="
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeTZxTmdENHFmZ1pNdWFkbUIvUGxaSkt1d3d2M2V2cHhqSk1XRGJLY1hhRE54NmxsNXdYQld2dnh1TDFGNkZheWwvNEJKT1lhQUVWZ1MvbHQ4T3QxUHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyMTc3CWZpbGU6UG9ydGFsLU1GRV8wLjEuMjAzX3g2NC1zZXR1cC5leGUKdDI4OHhTTmFHVDVMb2ZXN0JWQjNweVZvWHpmb1V0ZTNNdUFiRXNWYldGSnFib2dHMFdVUzJBK0pPMlVXMXZxZklEa0tGTXhDSHRzT2dESHliWmlkQWc9PQo=",
-      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.203/Portal-MFE_0.1.203_x64-setup.exe"
+      "url": "https://github.com/MFE-Usine/mfe-portal-updater/releases/download/web-v0.1.204/Portal-MFE_0.1.204_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbTAzZGpFakxPeXlyU3ZZNnA4cWlkNndYeks1MHJpeTFzd0luQTZGQm1PTG9GVEIwSy9QamN0MVhFK2wrNWZCcHBlR25YNzlqb0hvQ3dxR24vNTJvbkQ1VzJWd3hkNmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0OTA5CWZpbGU6UG9ydGFsLU1GRV8wLjEuMjA0X3g2NC1zZXR1cC5leGUKRzJZbnhJVE54YWZDdlF5Vmx1RjhueHZCck5ybzdxRmN4R1FsSmZKNlkxNzk0YUJ2U09Va05QRGtGZWk2TUN0T2Q0M1JRRXFpYzJ5WVdhNGdWL28zRHc9PQo="
     }
   }
 }
